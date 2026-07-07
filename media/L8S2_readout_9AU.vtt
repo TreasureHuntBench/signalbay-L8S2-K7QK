@@ -1,0 +1,14 @@
+WEBVTT
+
+NOTE kind=ledger readout
+NOTE run_ref=L8S2-STVN
+
+00:00:00.000 --> 00:00:23.000
+series calibration
+
+00:00:23.000 --> 00:00:24.000
+repository=signalbay-L8S2-HMNR
+document=candidates/L8S2_EE0_survey.md
+
+00:00:24.000 --> 00:00:31.000
+archive readout complete
